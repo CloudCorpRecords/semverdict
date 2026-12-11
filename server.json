@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "description": "Semantic versioning workbench: parse, compare, bump, and range checks.",
+  "name": "io.github.CloudCorpRecords/semverdict",
+  "packages": [],
+  "remotes": [],
+  "title": "semverdict",
+  "version": "0.1.0"
+}
